@@ -1,0 +1,143 @@
+/* 🌌 MAIN CONTAINER */
+.container {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 📦 LEFT PANEL */
+.sidebar {
+  width: 30%;
+  padding: 20px;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  color: white;
+  overflow-y: auto;
+}
+
+/* 🗺 MAP */
+.map {
+  width: 70%;
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: 45%;
+    padding: 15px;
+  }
+
+  .map {
+    width: 100%;
+    height: 55%;
+  }
+}
+
+/* 📱 SMALL PHONE FIX */
+@media (max-width: 480px) {
+  .sidebar {
+    height: 50%;
+    padding: 10px;
+  }
+
+  .map {
+    height: 50%;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+}
+
+/* 🧾 TITLE */
+.title {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+/* 🔽 DROPDOWN */
+.dropdown {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: none;
+  outline: none;
+}
+
+/* 🌟 CARD */
+.card {
+  background: rgba(30, 41, 59, 0.8);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* 🟢 BEST ROUTE */
+.best {
+  border-left: 5px solid #22c55e;
+}
+
+/* 🔵 ROUTE INDICATOR */
+.route-indicator {
+  width: 18px;
+  height: 4px;
+  margin-right: 8px;
+  border-radius: 5px;
+}
+
+/* 🚀 DELIVERY CARD */
+.delivery-card {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1e293b, #020617);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+  font-size: 14px;
+}
+
+/* 📱 MOBILE DELIVERY CARD */
+@media (max-width: 480px) {
+  .delivery-card {
+    padding: 12px;
+    font-size: 13px;
+  }
+}
+
+/* 🌟 HIGHLIGHT TEXT */
+.highlight {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.order-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  transform: scale(1.03);
+}
+
+.order-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
